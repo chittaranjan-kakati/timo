@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Timo is a study timer and task management app designed to help you stay focused and organize your study sessions.">
+  <title>Timo — Study Timer &amp; Productivity</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181b21;
+      --border: #272b33;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #3b82f6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 24px 16px;
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .wrapper {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 14px 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-weight: 750;
+      font-size: 1.15rem;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.03em;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 64px 28px;
+    }
+    .content { max-width: 600px; }
+    .eyebrow {
+      display: inline-block;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.12);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 7vw, 4rem);
+      line-height: 1.1;
+      letter-spacing: -0.05em;
+      margin: 0 0 18px;
+    }
+    .description {
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin: 0 auto 30px;
+    }
+    .links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .links a {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .links a.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: white;
+    }
+    .links a:hover { border-color: var(--accent); }
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      padding: 8px 0;
+      font-size: 0.85rem;
+      color: #71717a;
+    }
+    @media (max-width: 480px) {
+      body { padding: 16px 12px; }
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 16px; }
+      main { padding: 48px 20px; }
+      .description { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <nav>
+      <a class="brand" href="index.html">Timo</a>
+      <div class="nav-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="content">
+        <span class="eyebrow">Study timer &amp; productivity</span>
+        <h1>Make time for what matters.</h1>
+        <p class="description">
+          Timo helps you organize study tasks, track focus sessions, and keep an eye on your daily study goals — all in one place.
+        </p>
+        <div class="links">
+          <a class="primary" href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </main>
+
+    <footer>&copy; 2026 Timo &bull; Built by Chittaranjan Kakati</footer>
+  </div>
+</body>
+</html>
